@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        class student {
+            constructor(name, age, gender) {
+                this.name = name;
+                this.age = age;
+                this.gender = gender;  
+            }
+            static hello() {
+                document.write("Hello Students");
+            }
+            static hi(x) {
+                document.write("Hi " + x.name);
+            }    
+        }
+        var student1 = new student("Kenil", 12, "Male");
+        document.write(student1.name);
+        document.write("<br>");
+        document.write(student1.age);
+        document.write("<br>");
+        document.write(student1.gender)
+        document.write("<br>");
+        student.hello();
+        document.write("<br>");
+        student.hi(student1);
+        document.write("<br>");
+
+        class subject extends student {
+            constructor(name, marks) {
+                super(name);
+                this.marks = marks;
+            }
+            display() {
+                document.write("Name: " + this.name + "<br>");
+                document.write("Marks: " + this.marks + "<br>");
+            }
+        }
+        var subject1 = new subject("Kenil", 100);
+        subject1.display();
+
+    </script>
+</body>
+</html>
